@@ -10,7 +10,8 @@ The core goal of this analysis is to calculate **True Net Profit**, **Return on 
 ## 🖼️ Dashboard Preview
 Below is the finalized performance dashboard built in Excel, featuring automated financial formulas and conditional formatting to highlight margin losses:
 
-![Dashboard Preview](dashborad preview)
+<img width="1133" height="508" alt="Screenshot 2026-07-08 153536" src="https://github.com/user-attachments/assets/41adba71-9a72-4925-b75f-320cac71344a" />
+
 
 
 ---
